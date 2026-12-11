@@ -8,6 +8,7 @@ env:
 
   # Set the build time zone
   TZ: America/Denver
+
 on:
   push:
     branches:
