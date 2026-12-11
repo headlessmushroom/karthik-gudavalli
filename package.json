@@ -1,0 +1,8 @@
+{
+  "workspaces": [
+    "packages/hugoautogen"
+  ],
+  "devDependencies": {
+    "@zetxek/adritian-theme-helper": "^1.0.5"
+  }
+}
